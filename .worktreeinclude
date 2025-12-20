@@ -1,10 +1,7 @@
-# Environment files
-.env
-.env.*
-*evals.env
+# Dependencies (saves npm install time)
+node_modules
 
-# Local ignore rules
-.clineignore
-
-# Local Claude settings
-**/.claude/settings.local.json
+# Generated proto files (saves npm run protos time)
+src/generated/
+src/shared/proto/
+webview-ui/src/services/grpc-client.ts
